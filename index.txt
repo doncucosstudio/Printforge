@@ -1,0 +1,55 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   PRINTFORGE  —  AI-Powered 3D Print Optimizer              ║
+║   Version 2.4  ·  Single-File HTML App                      ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+WHAT'S IN THIS PACKAGE
+──────────────────────
+  printforge.html              ← The app (open this!)
+  PRINTFORGE-Setup-Guide.pdf   ← Full setup & user guide
+  README.txt                   ← This file
+
+QUICK START (2 minutes)
+───────────────────────
+1. Double-click  printforge.html  to open it in your browser
+2. You'll see the Setup screen — follow the 3 on-screen steps
+3. Get a FREE API key at:  https://console.anthropic.com/
+4. Paste your key, click SAVE KEY, then LAUNCH
+5. Start optimizing!
+
+REQUIREMENTS
+────────────
+  ✓ Any modern web browser (Chrome, Firefox, Safari, Edge)
+  ✓ Internet connection (for AI calls only)
+  ✓ Free Anthropic account + API key
+  ✓ Optional: $5 API credit (~2,500+ optimizations)
+
+NO INSTALLATION REQUIRED
+────────────────────────
+Printforge is a single self-contained HTML file.
+Nothing to install. No Python, no Node.js, no server.
+
+COST TO USE
+───────────
+  Each optimization ≈ $0.001–0.003 USD
+  $5 credit = roughly 2,000–5,000 optimizations
+  New Anthropic accounts receive free trial credits
+
+API KEY PRIVACY
+───────────────
+Your API key is stored in your browser's localStorage.
+It is only ever sent to Anthropic's API (api.anthropic.com).
+It is never sent to any other server.
+
+SUPPORT & UPDATES
+─────────────────
+See the full PDF guide: PRINTFORGE-Setup-Guide.pdf
+
+For help with Anthropic API keys:
+  https://docs.anthropic.com/en/api/getting-started
+
+──────────────────────────────────────────────────────────────
+PRINTFORGE  ·  Digital Download  ·  For personal & commercial use
+──────────────────────────────────────────────────────────────
